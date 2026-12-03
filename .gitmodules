@@ -1,0 +1,4 @@
+[submodule "soccat_rl"]
+	path = soccat_rl
+	url = https://github.com/checkpoint214159/soccat_rl.git
+	branch = soccat
