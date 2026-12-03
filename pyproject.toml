@@ -1,7 +1,7 @@
 [project]
 name = "soccat"
 version = "0.1.0"
-description = "Add your description here"
+description = "SoCCat walking robot: hardware, robot description, tools"
 readme = "README.md"
-requires-python = ">=3.13"
-dependencies = []
+requires-python = ">=3.10"
+dependencies = ["pyyaml>=6"]
